@@ -1,0 +1,6 @@
+{
+  "name": "Verdant Events CRM",
+  "description": "Event Management CRM for leads, automatic lead scoring, team roles, approval workflows, and audit history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
